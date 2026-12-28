@@ -1,0 +1,11 @@
+{
+  "name": "telangana-heritage-passport",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "node -e \"const h=require('http'),f=require('fs'),p=require('path');const r=p.resolve('.');const m={'.html':'text/html; charset=utf-8','.css':'text/css; charset=utf-8','.js':'text/javascript; charset=utf-8','.jpg':'image/jpeg','.jpeg':'image/jpeg','.png':'image/png','.svg':'image/svg+xml','.webp':'image/webp','.json':'application/json','.ico':'image/x-icon'};h.createServer((req,res)=>{const u=(req.url||'/').split('?')[0];let rel;try{rel=decodeURIComponent(u);}catch{res.writeHead(400);return res.end();}if(rel==='/')rel='/index.html';const fp=p.resolve(r,'.'+rel);if(fp!==r&&!fp.startsWith(r+p.sep)){res.writeHead(403);return res.end();}f.stat(fp,(e,s)=>{if(e||!s.isFile()){res.writeHead(404);return res.end('Not found');}res.writeHead(200,{'Content-Type':m[p.extname(fp).toLowerCase()]||'application/octet-stream'});f.createReadStream(fp).pipe(res);});}).listen(3000,'0.0.0.0',()=>console.log('Serving static site on http://0.0.0.0:3000'));\"",
+    "build": "rm -rf dist && mkdir -p dist && cp index.html explore.html quiz.html about.html style.css script.js dist/ && cp -r assets dist/",
+    "preview": "node -e \"const h=require('http'),f=require('fs'),p=require('path');const r=p.resolve('dist');const m={'.html':'text/html; charset=utf-8','.css':'text/css; charset=utf-8','.js':'text/javascript; charset=utf-8','.jpg':'image/jpeg','.jpeg':'image/jpeg','.png':'image/png','.svg':'image/svg+xml','.webp':'image/webp','.json':'application/json','.ico':'image/x-icon'};h.createServer((req,res)=>{const u=(req.url||'/').split('?')[0];let rel;try{rel=decodeURIComponent(u);}catch{res.writeHead(400);return res.end();}if(rel==='/')rel='/index.html';const fp=p.resolve(r,'.'+rel);if(fp!==r&&!fp.startsWith(r+p.sep)){res.writeHead(403);return res.end();}f.stat(fp,(e,s)=>{if(e||!s.isFile()){res.writeHead(404);return res.end('Not found');}res.writeHead(200,{'Content-Type':m[p.extname(fp).toLowerCase()]||'application/octet-stream'});f.createReadStream(fp).pipe(res);});}).listen(3000,'0.0.0.0',()=>console.log('Previewing dist on http://0.0.0.0:3000'));\"",
+    "lint": "node --check script.js"
+  }
+}

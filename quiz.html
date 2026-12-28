@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Stamp-Collector Quiz — Telangana Heritage Passport</title>
+    <meta
+      name="description"
+      content="Answer six heritage questions covering Telangana's Kakatiya and Qutb Shahi monuments to press every engraved digital stamp into your passport. Co-credited to CMR School, Kundapally and Powered by Oroindia.com."
+    />
+    <meta property="og:title" content="Stamp-Collector Quiz — Telangana Heritage Passport" />
+    <meta
+      property="og:description"
+      content="Collect all six Telangana monument stamps through an interactive heritage quiz saved locally in your passport."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="index.html" class="brand-mark">Telangana Heritage Passport</a>
+
+        <nav class="site-nav" aria-label="Primary navigation">
+          <a href="index.html" class="nav-link">Home</a>
+          <a href="explore.html" class="nav-link">Explore</a>
+          <a href="quiz.html" class="nav-link" aria-current="page">Stamp Quiz</a>
+          <a href="about.html" class="nav-link">About</a>
+        </nav>
+
+        <div class="header-actions">
+          <button
+            type="button"
+            class="btn btn-primary passport-trigger"
+            data-open-passport
+            aria-label="Open Passport Stamp Book"
+          >
+            Passport <span class="passport-count-inline" data-passport-count>0/6</span>
+          </button>
+          <button
+            type="button"
+            class="mobile-menu-btn"
+            aria-expanded="false"
+            aria-controls="mobile-nav-panel"
+            aria-label="Open navigation menu"
+          >
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M4 7h16M4 12h16M4 17h16" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <nav id="mobile-nav-panel" class="mobile-nav-panel" aria-label="Mobile navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="explore.html" class="nav-link">Explore</a>
+        <a href="quiz.html" class="nav-link" aria-current="page">Stamp Quiz</a>
+        <a href="about.html" class="nav-link">About</a>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <section class="page-hero">
+        <div class="container">
+          <div class="page-hero-grid reveal">
+            <div class="page-hero-copy">
+              <p class="kicker">Interactive Stamp Collector</p>
+              <h1 class="display-title">Answer each question to stamp your passport</h1>
+              <p class="prose">
+                Each monument carries one multiple-choice question grounded in its history and
+                architecture. A correct answer presses that site’s engraved seal directly into your
+                passport book and saves your progress on this device.
+              </p>
+            </div>
+            <div class="page-hero-aside">
+              <div class="meta-line" style="justify-content: space-between;">
+                <span class="kicker">Best Session</span>
+                <strong class="tabular" id="quiz-best-score">0/6</strong>
+              </div>
+              <div class="meta-line" style="justify-content: space-between;">
+                <span class="kicker">Stamps Collected</span>
+                <strong class="tabular" data-passport-count>0/6</strong>
+              </div>
+              <div class="progress-track" aria-hidden="true">
+                <div class="progress-fill" data-passport-progress></div>
+              </div>
+              <button type="button" class="btn btn-secondary" data-open-passport style="width: 100%;">
+                Open Stamp Book
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="quiz-layout reveal reveal-delay-1">
+            <section class="quiz-card" id="quiz-stage" aria-label="Heritage stamp quiz"></section>
+
+            <aside class="quiz-sidebar" aria-label="Stamp checklist">
+              <div class="sidebar-folio">
+                <div>
+                  <p class="kicker">Monument Index</p>
+                  <h2 style="font-size: 1.2rem; margin-top: 0.2rem;">Jump to any stamp</h2>
+                </div>
+                <div class="mini-stamp-grid" id="quiz-stamp-rail"></div>
+                <p class="meta-line" style="font-size: 0.78rem;">
+                  Need a hint before answering? Open field notes in the <a href="explore.html" style="color: var(--indigo); text-decoration: underline; text-underline-offset: 3px;">Explore Archive</a>.
+                </p>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <p class="footer-brand">Telangana Heritage Passport</p>
+            <p class="prose" style="font-size: 0.9rem; max-width: 44ch;">
+              A student-friendly editorial guide to Telangana's historic forts, temples, and
+              civic architecture, paired with an interactive passport stamp collector.
+            </p>
+          </div>
+          <div>
+            <p class="footer-col-title">Navigation</p>
+            <ul class="footer-links">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="explore.html">Explore Sites</a></li>
+              <li><a href="quiz.html">Stamp Quiz</a></li>
+              <li><a href="about.html">About &amp; Credits</a></li>
+            </ul>
+          </div>
+          <div>
+            <p class="footer-col-title">Passport Actions</p>
+            <ul class="footer-links">
+              <li><a href="explore.html">Review Monument Field Notes</a></li>
+              <li><a href="about.html">About This Project</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-credit-band">
+          <div class="credit-lockup">
+            <span class="credit-partner">CMR School, Kundapally</span>
+            <span class="credit-divider" aria-hidden="true"></span>
+            <a
+              href="https://oroindia.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="credit-partner"
+            >
+              Powered by Oroindia.com
+            </a>
+          </div>
+          <p class="footer-colophon">
+            Telangana Heritage Passport · Equal joint credit to CMR School, Kundapally and Powered by Oroindia.com.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

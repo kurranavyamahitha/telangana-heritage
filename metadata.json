@@ -1,0 +1,8 @@
+{
+  "name": "Telangana Heritage Passport",
+  "description": "A multi-page static editorial guide to six historic monuments of Telangana featuring an interactive stamp-collector quiz and site archive. Co-credited equally to CMR School, Kundapally and Powered by Oroindia.com.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

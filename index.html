@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Telangana Heritage Passport</title>
+    <meta
+      name="description"
+      content="An editorial digital passport to six historic monuments of Telangana, featuring an interactive stamp-collector quiz and site guide. Co-credited to CMR School, Kundapally and Powered by Oroindia.com."
+    />
+    <meta property="og:title" content="Telangana Heritage Passport" />
+    <meta
+      property="og:description"
+      content="Explore Telangana's architectural landmarks and collect engraved digital passport stamps through an interactive heritage quiz."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="index.html" class="brand-mark">Telangana Heritage Passport</a>
+
+        <nav class="site-nav" aria-label="Primary navigation">
+          <a href="index.html" class="nav-link" aria-current="page">Home</a>
+          <a href="explore.html" class="nav-link">Explore</a>
+          <a href="quiz.html" class="nav-link">Stamp Quiz</a>
+          <a href="about.html" class="nav-link">About</a>
+        </nav>
+
+        <div class="header-actions">
+          <button
+            type="button"
+            class="btn btn-primary passport-trigger"
+            data-open-passport
+            aria-label="Open Passport Stamp Book"
+          >
+            Passport <span class="passport-count-inline" data-passport-count>0/6</span>
+          </button>
+          <button
+            type="button"
+            class="mobile-menu-btn"
+            aria-expanded="false"
+            aria-controls="mobile-nav-panel"
+            aria-label="Open navigation menu"
+          >
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M4 7h16M4 12h16M4 17h16" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <nav id="mobile-nav-panel" class="mobile-nav-panel" aria-label="Mobile navigation">
+        <a href="index.html" class="nav-link" aria-current="page">Home</a>
+        <a href="explore.html" class="nav-link">Explore</a>
+        <a href="quiz.html" class="nav-link">Stamp Quiz</a>
+        <a href="about.html" class="nav-link">About</a>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <!-- Editorial Hero Spread -->
+      <section class="hero-section">
+        <div class="container">
+          <div class="hero-grid">
+            <div class="hero-copy reveal">
+              <p class="kicker">Deccan Archival Folio · Edition I</p>
+              <h1 class="display-title">A field passport to the stone and memory of Telangana</h1>
+              <p class="hero-deck">
+                Journey across six celebrated monuments spanning the Kakatiya and Qutb Shahi centuries.
+                Inspect field notes, answer one heritage question per site, and press each engraved
+                stamp into your personal passport book.
+              </p>
+              <div class="hero-actions">
+                <a href="quiz.html" class="btn btn-primary">Start Stamp Quiz</a>
+                <a href="explore.html" class="btn btn-secondary">Explore All 6 Sites</a>
+              </div>
+              <div class="hero-credit-note" aria-label="Project credits">
+                <span class="credit-partner">CMR School, Kundapally</span>
+                <span class="credit-divider" aria-hidden="true"></span>
+                <a
+                  href="https://oroindia.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="credit-partner"
+                >
+                  Powered by Oroindia.com
+                </a>
+              </div>
+            </div>
+
+            <figure class="hero-plate reveal reveal-delay-1" style="margin: 0;">
+              <div class="hero-image-frame">
+                <img
+                  src="assets/images/charminar.jpg"
+                  alt="Early morning architectural photograph of Charminar's four limestone minarets and central arched gateway in Hyderabad, Telangana."
+                  referrerpolicy="no-referrer"
+                />
+              </div>
+              <figcaption class="plate-caption">
+                <span><em>Plate I — Charminar, 1591 CE</em></span>
+                <span class="tabular">Hyderabad · 17.3616° N, 78.4747° E</span>
+              </figcaption>
+            </figure>
+          </div>
+
+          <div class="ledger-strip reveal reveal-delay-2" role="region" aria-label="Passport overview">
+            <div class="ledger-cell">
+              <span class="ledger-label">Catalogued Sites</span>
+              <span class="ledger-value">06</span>
+              <span class="ledger-sub">Protected monuments</span>
+            </div>
+            <div class="ledger-cell">
+              <span class="ledger-label">Districts Covered</span>
+              <span class="ledger-value">04</span>
+              <span class="ledger-sub">Hyderabad, Mulugu, Warangal, Hanumakonda</span>
+            </div>
+            <div class="ledger-cell">
+              <span class="ledger-label">Historical Span</span>
+              <span class="ledger-value">1163–1687</span>
+              <span class="ledger-sub">Kakatiya &amp; Qutb Shahi eras</span>
+            </div>
+            <div class="ledger-cell">
+              <span class="ledger-label">Your Progress</span>
+              <span class="ledger-value" data-passport-count>0/6</span>
+              <span class="ledger-sub">Saved on this device</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Interactive Monument Folio Previewer -->
+      <section class="section section-paper">
+        <div class="container">
+          <div class="section-head reveal">
+            <div class="section-head-copy">
+              <p class="kicker">Interactive Register</p>
+              <h2 class="section-title">Inspect each monument page and stamp seal</h2>
+            </div>
+            <a href="explore.html" class="btn-quiet">Open full archive</a>
+          </div>
+
+          <div class="folio-grid reveal reveal-delay-1">
+            <div class="folio-index" id="folio-index" aria-label="Select a monument folio"></div>
+            <div class="folio-sheet" id="folio-sheet" aria-live="polite"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Featured Site Cards -->
+      <section class="section">
+        <div class="container">
+          <div class="section-head reveal">
+            <div class="section-head-copy">
+              <p class="kicker">Selected Plates</p>
+              <h2 class="section-title">Three architectural landmarks to begin your trail</h2>
+            </div>
+            <a href="explore.html" class="btn btn-secondary">View All 6 Sites</a>
+          </div>
+
+          <div class="sites-grid" id="featured-sites-grid"></div>
+        </div>
+      </section>
+
+      <!-- Passport Stamp Collection Wall -->
+      <section class="section section-paper">
+        <div class="container">
+          <div class="section-head reveal">
+            <div class="section-head-copy">
+              <p class="kicker">Stamp Ledger</p>
+              <h2 class="section-title">Your Telangana passport stamps</h2>
+              <p class="prose" data-passport-status-line>0 of 6 heritage stamps collected across Telangana.</p>
+            </div>
+            <a href="quiz.html" class="btn btn-primary">Collect Missing Stamps</a>
+          </div>
+
+          <div class="progress-track" style="margin-bottom: 1.5rem;" aria-hidden="true">
+            <div class="progress-fill" data-passport-progress></div>
+          </div>
+
+          <div class="stamp-wall reveal reveal-delay-1" data-stamp-wall></div>
+
+          <div class="ornament-rule" aria-hidden="true" style="margin-top: 2.75rem;">
+            <svg viewBox="0 0 28 16" fill="none" stroke="currentColor" stroke-width="1.2">
+              <path d="M1 14H27M6 14V6L14 2L22 6V14M10 14V9H18V14" />
+            </svg>
+          </div>
+        </div>
+      </section>
+
+      <!-- Equal Co-Credit Feature Strip -->
+      <section class="section-tight">
+        <div class="container">
+          <div class="feature-split reveal">
+            <div class="feature-split-card">
+              <p class="kicker">How This Passport Works</p>
+              <h2 class="section-title">Read, answer, press the ink stamp</h2>
+              <p class="prose">
+                Every monument in this passport pairs a documented field photograph with its own
+                engraved seal silhouette. Complete the six-question quiz to fill your passport,
+                then open the Stamp Book anytime to print your sheet.
+              </p>
+              <div style="display: flex; flex-wrap: wrap; gap: 0.75rem; padding-top: 0.35rem;">
+                <a href="quiz.html" class="btn btn-primary">Open Stamp Quiz</a>
+                <button type="button" class="btn btn-secondary" data-open-passport>View Stamp Book</button>
+              </div>
+            </div>
+
+            <div style="display: grid; gap: 1rem;">
+              <p class="kicker" style="text-align: center;">Created Together By</p>
+              <div class="credit-twin-grid">
+                <div class="credit-panel">
+                  <p class="kicker">Education Partner</p>
+                  <p class="credit-panel-name">CMR School, Kundapally</p>
+                </div>
+                <div class="credit-panel">
+                  <p class="kicker">Platform Partner</p>
+                  <a
+                    href="https://oroindia.com"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="credit-panel-name"
+                  >
+                    Powered by Oroindia.com
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <p class="footer-brand">Telangana Heritage Passport</p>
+            <p class="prose" style="font-size: 0.9rem; max-width: 44ch;">
+              A student-friendly editorial guide to Telangana's historic forts, temples, and
+              civic architecture, paired with an interactive passport stamp collector.
+            </p>
+          </div>
+          <div>
+            <p class="footer-col-title">Navigation</p>
+            <ul class="footer-links">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="explore.html">Explore Sites</a></li>
+              <li><a href="quiz.html">Stamp Quiz</a></li>
+              <li><a href="about.html">About &amp; Credits</a></li>
+            </ul>
+          </div>
+          <div>
+            <p class="footer-col-title">Heritage Eras</p>
+            <ul class="footer-links">
+              <li><a href="explore.html">Kakatiya Dynasty Monuments</a></li>
+              <li><a href="explore.html">Qutb Shahi Era Architecture</a></li>
+              <li><a href="quiz.html">Earn All 6 Passport Stamps</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-credit-band">
+          <div class="credit-lockup">
+            <span class="credit-partner">CMR School, Kundapally</span>
+            <span class="credit-divider" aria-hidden="true"></span>
+            <a
+              href="https://oroindia.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="credit-partner"
+            >
+              Powered by Oroindia.com
+            </a>
+          </div>
+          <p class="footer-colophon">
+            Telangana Heritage Passport · Equal joint credit to CMR School, Kundapally and Powered by Oroindia.com.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
